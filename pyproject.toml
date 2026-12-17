@@ -32,4 +32,4 @@ sortly = "main:main"
 sortly-gui = "main:main"
 
 [tool.setuptools]
-py-modules = ["main", "organizer", "categories"]
+py-modules = ["main", "organizer", "categories", "config"]
