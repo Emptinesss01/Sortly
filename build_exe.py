@@ -58,7 +58,7 @@ def main() -> int:
         if asset.exists():
             args += ["--add-data", f"{asset}{os.pathsep}assets"]
             bundled = True
-    if ICON_FILE.exists():
+    if sys.platform == "win32" and ICON_FILE.exists():
         args += ["--icon", str(ICON_FILE)]
     if not bundled:
         print("Note: no icon assets found - building without a custom icon.")
